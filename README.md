@@ -2,6 +2,8 @@
 
 A modern, responsive car rental booking website built with HTML, CSS, and vanilla JavaScript. This project provides a user-friendly interface for browsing available vehicles, checking rental rates, and viewing customer reviews.
 
+Live site: https://cruiz-car-rentals.vercel.app/
+
 ![Car Rental Website](assets/images/hero-bg.png)
 
 ## 📋 Table of Contents
@@ -80,7 +82,10 @@ car-rental-site-v2/
    - Select "Open with Live Server"
    - Site will open at `http://127.0.0.1:5500`
 
-3. **Or open directly in browser**
+3. **Or view the deployed site**
+  - Open https://cruiz-car-rentals.vercel.app/
+
+4. **Or open directly in browser**
    - Simply open `index.html` in your web browser
 
 ## 📖 Usage
