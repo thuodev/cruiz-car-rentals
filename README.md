@@ -296,6 +296,14 @@ Feel free to fork, modify, and improve this project. Some areas for contribution
 - UI/UX improvements
 - Documentation updates
 
+## 🔐 Authentication
+
+- Added signup and sign in pages for user authentication.
+- Signup collects name, email, and password and performs basic client-side validation.
+- Sign in accepts email and password and sets a simple client-side session (no backend required).
+- Authentication pages are implemented as static HTML/CSS/JS and can be integrated with a backend later.
+
+
 ## 📧 Support
 
 For questions or issues, please open an issue or contact the project maintainer.

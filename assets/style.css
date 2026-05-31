@@ -562,3 +562,151 @@ header {
     grid-template-columns: repeat(auto-fit, minmax(254px, auto));
   }
 }
+
+/* ==========================================
+   Authentication Pages Layout Styling
+   ========================================== */
+.auth-body {
+  background: #eeeff1;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 450px;
+  position: relative;
+}
+
+.back-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--text-color);
+  font-weight: 500;
+  margin-bottom: 15px;
+  transition: color 0.3s ease;
+}
+
+.back-home:hover {
+  color: var(--main-color);
+}
+
+.auth-card {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 1rem;
+  box-shadow: 1px 4px 41px rgba(0, 0, 0, 0.05);
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.auth-logo {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+.auth-header h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.auth-header p {
+  color: #777;
+  font-size: 0.9rem;
+}
+
+.auth-input-box {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.auth-input-box label {
+  font-weight: 500;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.auth-input-box input {
+  padding: 12px;
+  background: #eeeff1;
+  border: 1px solid transparent;
+  outline: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.auth-input-box input:focus {
+  border-color: var(--main-color);
+}
+
+.auth-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  margin-bottom: 25px;
+  color: #555;
+}
+
+.auth-options input[type="checkbox"] {
+  accent-color: var(--main-color);
+}
+
+.forgot-pass {
+  color: #474fa0;
+  font-weight: 500;
+}
+
+.forgot-pass:hover {
+  text-decoration: underline;
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  background: #474fa0;
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.auth-btn:hover {
+  background: var(--main-color);
+}
+
+.auth-footer {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.auth-footer a {
+  color: #474fa0;
+  font-weight: 600;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile Tweak for Auth Card */
+@media (max-width: 400px) {
+  .auth-card {
+    padding: 30px 20px;
+  }
+}

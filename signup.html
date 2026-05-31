@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Account - Cruiz-car-rentals</title>
+    <link rel="stylesheet" href="assets/style.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="auth-body">
+    <div class="auth-container">
+      <a href="index.html" class="back-home"
+        ><i class="bx bx-arrow-back"></i> Back to Home</a
+      >
+
+      <div class="auth-card">
+        <div class="auth-header">
+          <img src="assets/images/jeep.png" alt="Jeep Logo" class="auth-logo" />
+          <h2>Create Account</h2>
+          <p>Join us to get the best rental rates</p>
+        </div>
+
+        <form action="" id="signup-form">
+          <div class="auth-input-box">
+            <label for="signup-name">Full Name</label>
+            <input
+              type="text"
+              id="signup-name"
+              placeholder="John Doe"
+              required
+            />
+          </div>
+
+          <div class="auth-input-box">
+            <label for="signup-email">Email Address</label>
+            <input
+              type="email"
+              id="signup-email"
+              placeholder="name@example.com"
+              required
+            />
+          </div>
+
+          <div class="auth-input-box">
+            <label for="signup-password">Password</label>
+            <input
+              type="password"
+              id="signup-password"
+              placeholder="Minimum 8 characters"
+              minlength="8"
+              required
+            />
+          </div>
+
+          <div class="auth-options">
+            <label
+              ><input type="checkbox" required /> I agree to the Terms &
+              Conditions</label
+            >
+          </div>
+
+          <button type="submit" class="auth-btn">Register</button>
+        </form>
+
+        <div class="auth-footer">
+          <p>Already have an account? <a href="signin.html">Sign in here</a></p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
